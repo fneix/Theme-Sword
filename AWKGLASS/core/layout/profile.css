@@ -1,0 +1,104 @@
+/**
+ * AWKGLASS Full Integrated Custom Color CSS
+ * All purples replaced with rgb(201, 163, 134)
+ * Frosted glass effects preserved
+ */
+
+/* =========================== */
+/* VARIABLES */
+:root {
+    --darkPurple-background: rgb(201, 163, 134);
+    --highlight: rgb(201, 163, 134);
+    --highlighted-channel-color: rgb(201, 163, 134);
+    --custom-spoiler-color: rgb(201, 163, 134);
+}
+
+/* =========================== */
+/* APP BACKGROUND & SIDEBAR */
+.d5f3cd116f175f35-wrapper,
+._37e49614b9f110a9-container,
+._5e434347c823b592-panels,
+.b962dc319e969a3f-container,
+.theme-dark #vc-spotify-player {
+    background-color: var(--darkPurple-background) !important;
+    backdrop-filter: blur(8px); /* glass effect */
+    border: 1px solid var(--highlight);
+    border-radius: 8px;
+}
+
+/* Highlighted channels (pill) */
+#app-mount ._5e434347c823b592-guilds [class*=pill] span[style*="height: 40"] {
+    background-color: var(--highlighted-channel-color);
+}
+
+/* Sidebar card / panels */
+.sidebarCard_b962dc {
+    background-color: var(--highlight) !important;
+}
+
+/* =========================== */
+/* PANELS (Activity, VC, Spotify) */
+._5e434347c823b592-activityPanel,
+.e131a99484292a19-container,
+._5dec784a68542d60-panel {
+    background-color: var(--darkPurple-background) !important;
+    border: 1px solid var(--highlight);
+    border-radius: 8px;
+}
+
+.f1ceaca61b18918e-colorable.f1ceaca61b18918e-greenGlow {
+    color: var(--highlight);
+    background: rgba(var(--highlighted-channel-color), 0.2);
+}
+.f1ceaca61b18918e-colorable.f1ceaca61b18918e-greenGlow:hover {
+    background: rgba(var(--highlighted-channel-color), 0.5);
+}
+
+/* =========================== */
+/* PROFILE TAB / BOTTOM-LEFT */
+._37e49614b9f110a9-container,
+._5e434347c823b592-panels,
+.b962dc319e969a3f-container,
+.profile-outer,
+.account,
+.account .background,
+.accountPanel-3tYc0P {
+    background-color: var(--darkPurple-background) !important;
+    border-color: var(--highlight) !important;
+    backdrop-filter: blur(8px);
+    background-image: none !important; /* remove any PNG */
+}
+
+.username-1A8OIy,
+.account-username {
+    color: var(--highlight) !important;
+}
+
+/* =========================== */
+/* CHANNELS & SCROLLABLE AREAS */
+._133bf5eea8e33a34-tabBody,
+._535437b3d3b11fd1-sidebarScrollable ._535437b3d3b11fd1-scroller,
+._23e6b439306f125a-standardSidebarView,
+._23e6b439306f125a-contentRegionScroller,
+.d8f25bf4f76423e6-container {
+    background: rgba(201, 163, 134, 0.6);
+    backdrop-filter: blur(8px);
+}
+
+/* =========================== */
+/* HIGHLIGHTS, BORDERS, SPOILERS */
+._6e9f8dce4cc18de3-childWrapper {
+    color: var(--highlight);
+}
+
+._5e434347c823b592-panels::after,
+._5e434347c823b592-panels:hover::after {
+    background: var(--darkPurple-background);
+    border: 1px solid var(--highlight);
+}
+
+/* =========================== */
+/* OPTIONAL: Settings menu gradient */
+._409aa1aeee28d5f7-fixedContent:after {
+    background: linear-gradient(to bottom, var(--darkPurple-background), transparent);
+}
